@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.1](https://github.com/sebastienc/simple-budget/compare/v1.3.0...v1.3.1) (2026-12-27)
+
+
+### Fixes
+
+* **deps:** force patched tar and minimatch in the packaging tools ([f295044](https://github.com/sebastienc/simple-budget/commit/f2950449b19da9517046c96c50a4b8def0b02c36))
+* **deps:** update parse5 and semver ([268a037](https://github.com/sebastienc/simple-budget/commit/268a0374e4c0ad564d16e1f83a2b43b0980fe72e))
+* **deps:** update vitest and i18next to patched releases ([0fa61f5](https://github.com/sebastienc/simple-budget/commit/0fa61f5ac1da07ca027db033ee3b45330fecce29))
+* **deps:** update vulnerable packages within their current ranges ([52525c6](https://github.com/sebastienc/simple-budget/commit/52525c64f7775ca800ee55235e4e24fa2aa8d374))
+* **deps:** use node-gyp 13, which works with tar 8 ([88fcf29](https://github.com/sebastienc/simple-budget/commit/88fcf29391e29f8ebd6219a708384d690dc1798b))
+
 ## [1.3.0](https://github.com/sebastienc/simple-budget/compare/v1.2.1...v1.3.0) (2026-11-09)
 
 
